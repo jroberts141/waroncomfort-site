@@ -143,6 +143,26 @@ blockquote{margin:0;padding-left:20px;border-left:3px solid var(--thread)}
 .road-narrow .road li{border-color:#566038}
 .road-narrow .road strong::before{color:var(--brass-lt)}
 .road-narrow .road span{color:#DCD7C6}
+.you-are-here{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:8px}
+.you-are-here ol{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:0}
+.you-are-here li{display:flex;align-items:center}
+.you-are-here li+li::before{content:"";width:34px;height:3px;background:var(--thread);margin:0 8px}
+.you-are-here a{display:flex;align-items:center;gap:6px;text-decoration:none;color:var(--ink-2);font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.you-are-here b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:2px solid var(--thread);color:var(--thread);font-size:13px}
+.you-are-here li.on a{color:var(--ink)}.you-are-here li.on b{background:var(--thread);color:var(--paper)}
+@media (max-width:640px){.you-are-here li+li::before{width:14px;margin:0 4px}.you-are-here a{font-size:12px}}
+.thread-line{border-left:4px solid var(--thread);padding-left:16px;font-size:19px}
+.trail{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+.trail::before{content:"";position:absolute;left:8%;right:8%;top:22px;height:4px;background:var(--thread);z-index:0}
+.trail>li{position:relative;z-index:1}
+.trail .stop{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--thread);color:var(--paper);font-family:var(--display);font-weight:900;font-size:22px;margin-top:-46px;border:3px solid var(--canvas-2)}
+.trail .grows{font-family:var(--scripture);font-style:italic;color:var(--ink-2)}
+.trail>li.here{outline:3px solid var(--thread);outline-offset:3px}
+.trail.mini .card{padding:16px}.trail.mini .card p:not(.eyebrow){display:none}
+.trail-here{display:inline-block;background:var(--thread);color:var(--paper);font-family:var(--display);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px;padding:3px 10px;align-self:flex-start}
+.peek img{width:100%;height:auto;display:block}
+.next-road{border-top:4px solid var(--thread)}
+@media (max-width:900px){.trail{grid-template-columns:1fr;gap:56px}.trail::before{left:22px;right:auto;top:0;bottom:0;width:4px;height:auto}}
 .card{background:var(--paper);border:2px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:12px}
 .card .ico{color:var(--thread);width:34px;height:34px}
 .card a.more{margin-top:auto;font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:16px;text-decoration:none;display:inline-flex;gap:8px;align-items:center;color:var(--ink)}
@@ -308,12 +328,12 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="stack-lg">
-        <p class="eyebrow">Luke 18:27 &middot; Impossible with men. Possible with God.</p>
+        <p class="eyebrow">Luke 18:27 &middot; Impossible with man. Possible with God.</p>
         <h1 tabindex="-1"><span>War</span><span class="on">on</span><span>Comfort</span></h1>
-        <p class="lede">We equip Christians and their churches to leave comfort for covenant, doing hard things together until we depend on Jesus for everything.</p>
+        <p class="lede">Every hard thing is one more step toward depending on Jesus for everything. We give you the steps, the Scripture, and the people to take them with, so you never walk the road alone.</p>
         <div class="btn-row">
-          <a class="btn red" href="#the-fast">Join the 14-Day Fast <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
-          <a class="btn ghost" href="#shop">Shop the gear</a>
+          <a class="btn red" href="#the-fast">Start with the 14-Day Fast <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
+          <a class="btn ghost" href="#home" data-jump="road">See the whole road</a>
         </div>
       </div>
       <svg class="hero-art" viewBox="0 0 300 460" role="img" aria-label="A sewing needle with a red thread passing through its eye">
@@ -332,23 +352,184 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
   <section class="band">
     <div class="wrap grid-2">
       <div class="stack">
-        <p class="eyebrow">The enemy</p>
-        <h2>Comfort is the enemy</h2>
+        <p class="eyebrow">Sound familiar?</p>
+        <h2>Good gifts can quietly take the wheel</h2>
       </div>
       <div class="stack measure">
-        <p>Comfort is quiet. It tells us we have enough, know enough, and are doing enough. It lets us coast through the Christian life on our own resources until we forget we ever needed God at all.</p>
-        <p>Comfort isn't a sin. A warm house, a full fridge, and money in the bank are good gifts. The enemy is anything that becomes our master in Jesus' place.</p>
-        <p>Jesus watched a rich young ruler walk away sad, and said it is easier for a camel to go through a needle's eye than for a rich man to enter the kingdom of God. Then He said the part we need most: what is impossible for people is possible for God (Luke 18:27).</p>
-        <p><strong>We can't thread that needle. He can.</strong> So we pick a fight with the comfort that keeps us from Him.</p>
-        <p><a href="#about">Read the story behind the name</a></p>
+        <p>Most of us aren&rsquo;t running from God. We&rsquo;re just busy, comfortable, and a little tired. The phone fills the quiet minutes, the calendar fills the week, and the bank balance tells us we&rsquo;re going to be fine. None of those things are bad, because they&rsquo;re good gifts from a good Father.</p>
+        <p>But good gifts make terrible masters. Slowly, and without meaning to, we start leaning on them for the security, rest, and worth that only Jesus can give, and our need for Him gets harder to feel.</p>
+        <p>That isn&rsquo;t a reason for guilt. It&rsquo;s an invitation, because the One who gave every one of those gifts wants to be more to us than all of them put together.</p>
       </div>
     </div>
   </section>
 
   <section class="band on-panel">
+    <div class="wrap grid-2">
+      <div class="stack measure">
+        <p class="eyebrow">Luke 18 &middot; The story behind the name</p>
+        <h2>The man who walked away sad</h2>
+        <p>A rich young ruler once ran to Jesus with an honest question about eternal life. He had kept the commandments since he was a boy, and Jesus loved him. Then Jesus asked for the one thing he was holding on to.</p>
+        <p>He wasn&rsquo;t turned away for being rich. He walked away sad because his wealth had become his master, and he couldn&rsquo;t picture his life without it.</p>
+        <p>The disciples wondered out loud who could ever make it through, but Jesus gave the answer this whole ministry is built on. We can&rsquo;t thread that needle on our own, yet He can, and He loves to bring people through it.</p>
+      </div>
+      <div class="stack" style="justify-content:center">
+        <p class="verse">&ldquo;What is impossible with man is possible with God.&rdquo;<span class="verse-ref">Luke 18:27 (ESV)</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap grid-2">
+      <div class="stack">
+        <p class="eyebrow">Where we&rsquo;re headed</p>
+        <h2>Depending on Jesus, a little more each day</h2>
+      </div>
+      <div class="stack measure">
+        <p>The goal isn&rsquo;t a tougher you. It&rsquo;s a freer you, someone who has learned, one small step at a time, that Jesus is enough even when the comforts are gone.</p>
+        <p>We don&rsquo;t do hard things to earn His love, because in Christ we already have it. Instead, each hard thing shows us where we&rsquo;ve been leaning, and then it gives us a chance to lean on Him.</p>
+        <p class="thread-line"><strong>Every hard thing is one more step toward depending on Jesus for everything.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-panel" id="road">
+    <div class="wrap stack-lg">
+      <div class="stack"><p class="eyebrow">The road</p><h2>Three steps, one red thread</h2>
+      <p class="lede">You don&rsquo;t have to change everything at once. You only need the next step, and each one is built to carry you to the one after it.</p></div>
+      <ol class="trail">
+        <li class="card">
+          <span class="stop">1</span>
+          <p class="eyebrow">Hard Things &middot; Days to a weekend</p>
+          <h3>Start with one hard thing</h3>
+          <p class="grows">Hunger, cold, and quiet can&rsquo;t take away what Jesus gives, and you get to find that out firsthand.</p>
+          <p>Choose the 14-Day Fast, the New Year Plunge, or an outdoor retreat weekend, and do it on your own, with a group, or with your whole church.</p>
+          <a class="more" href="#hard-things">See Hard Things <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
+        </li>
+        <li class="card">
+          <span class="stop">2</span>
+          <p class="eyebrow">The Narrow Road &middot; 6 weeks</p>
+          <h3>Walk it every week</h3>
+          <p class="grows">What you learned in one hard thing becomes a daily habit of leaning on Him.</p>
+          <p>Six-week Bible studies for men, couples, teens, and families, with a short video for every session and a capstone hard thing to finish together.</p>
+          <a class="more" href="#narrow-road">See the study <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
+        </li>
+        <li class="card">
+          <span class="stop">3</span>
+          <p class="eyebrow">Cord &middot; All year</p>
+          <h3>Keep going together</h3>
+          <p class="grows">Brothers and sisters help you keep leaning on Jesus long after a season ends.</p>
+          <p>Small groups that stay together all year, with a hard thing each season. Church leaders get the Cord Field Guide, Hard Day event plans, and leader training.</p>
+          <a class="more" href="#churches">See Cord <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap stack-lg">
+      <div class="stack"><p class="eyebrow">What it feels like</p><h2>One step at a time, and never alone</h2>
+      <p class="lede">These aren&rsquo;t endurance tests. They&rsquo;re short, guided, and shared, so the hard part becomes the place where you meet Jesus instead of the place where you quit.</p></div>
+      <div class="grid-3">
+        <div class="stack"><h3>A day in the fast</h3><p>You open the workbook to the same page as everyone else, read a short passage, and answer a few honest questions. When the hunger comes, it becomes a reminder to pray rather than a reason to stop.</p></div>
+        <div class="stack"><h3>A week on the road</h3><p>Your group watches a short video, opens the Bible together, and each of you picks one hard thing for the week. By the next session, you have a story to tell and people who want to hear it.</p></div>
+        <div class="stack"><h3>A night with your Cord</h3><p>Same people, same table, all year long. You pray, confess, laugh, and plan the next hard thing, and no one has to carry the road by himself.</p></div>
+      </div>
+      <div class="grid-2 peek">
+        <figure><img src="../files/spread_fast.png" alt="Day 1 pages from the 14-Day Fast workbook" loading="lazy"><figcaption class="small muted">The 14-Day Fast workbook, Day 1</figcaption></figure>
+        <figure><img src="../files/spread_nr.png" alt="Week 1 pages from The Narrow Road for Men" loading="lazy"><figcaption class="small muted">The Narrow Road for Men, Week 1</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band on-dark">
+    <div class="wrap grid-2">
+      <div class="stack measure">
+        <p class="eyebrow">Who&rsquo;s walking with you</p>
+        <h2>Guides on the same road</h2>
+        <p>War on Comfort started in a pew in Coweta County, Georgia, with a Bible sliding off one knee and a notebook off the other. The question that followed changed everything: why make Bible study easier if we won&rsquo;t let the Bible stretch us?</p>
+        <p>We&rsquo;re a small, family-run ministry, and we&rsquo;re walking this road too. We don&rsquo;t have it all figured out, but we know the One who does, and we would love to walk it with you.</p>
+        <p><a href="#about" style="color:var(--brass-lt)">Read our story</a></p>
+      </div>
+      <ul class="tick-list" style="align-self:center">
+        <li><svg class="ico"><use href="#i-book"/></svg><div><strong>Reviewed by pastors.</strong> Every devotional page is checked by [PASTOR REVIEWER NAME, CHURCH] for faithfulness to Scripture before it ships.</div></li>
+        <li><svg class="ico"><use href="#i-shield"/></svg><div><strong>Reviewed by a physician.</strong> Fasting levels and safety guidance are checked by [PHYSICIAN REVIEWER NAME, MD], so you can push hard without guessing.</div></li>
+        <li><svg class="ico"><use href="#i-gift"/></svg><div><strong>Open hands.</strong> A tenth of every sale goes to people in need, and we publish where it goes.</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap stack-lg">
+      <div class="stack"><p class="eyebrow">Your next step &middot; January 2027</p><h2>Start with fourteen days</h2>
+      <p class="lede">Three days to lay it down, seven in the wilderness, and four on the road home. Everyone reads the same page each day, whatever level they choose, and everyone ends at the same table.</p></div>
+      <div class="stack">
+        <div class="days" id="days-strip" aria-hidden="true"></div>
+        <div class="phase-key">
+          <div><span>Days 1 to 3</span>Leave it at the gate</div>
+          <div><span>Days 4 to 10</span>Through the wilderness</div>
+          <div><span>Days 11 to 14</span>Possible with God</div>
+        </div>
+      </div>
+      <div class="btn-row"><a class="btn red" href="#the-fast">How the fast works</a><a class="btn ghost" href="#the-fast" data-jump="signup">Reserve a spot</a></div>
+      <div class="card" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+        <div class="stack" style="max-width:60ch"><h3>Leading a church?</h3><p>Bring the whole road to your people, from a church-wide fast to Cords that keep going all year. &ldquo;A threefold cord is not quickly broken&rdquo; (Ecclesiastes 4:12).</p></div>
+        <a class="btn" href="#churches">Cord for churches</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tight">
+    <div class="wrap grid-2" style="align-items:center">
+      <div class="stack"><h2>Get the dispatch</h2><p class="muted">Fast dates, new gear, and one short Scripture meditation a month. No noise.</p></div>
+      <div class="form-card">
+        <form class="inline-form" data-form="Newsletter signup" novalidate>
+          <label for="nl-email" style="flex-basis:100%">Email address</label>
+          <input id="nl-email" name="Email" type="email" autocomplete="email" required placeholder="you@example.com">
+          <button class="btn" type="submit">Subscribe</button>
+          <div class="form-msg" role="status" style="flex-basis:100%"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ================= ABOUT ================= -->
+<div class="page" data-page="about">
+  <section class="page-head"><div class="wrap stack">
+    <p class="eyebrow">About us</p>
+    <h1 tabindex="-1">Why we do hard things</h1>
+    <p class="lede">Comfort is a good gift, but it can quietly become a master. We exist to help Christians and their churches step out of it together, one hard thing at a time, until we depend on Jesus for everything.</p>
+  </div></section>
+
+  <section class="band"><div class="wrap grid-2">
+    <div class="stack measure">
+      <p class="eyebrow">The story behind the name</p>
+      <h2>The eye of the needle</h2>
+      <p>In Luke 18 a rich young ruler asks Jesus what he must do to inherit eternal life. He has kept the commandments from his youth. Jesus answers him plainly.</p>
+      <blockquote class="kjv">When Jesus heard this, he said to him, “One thing you still lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come, follow me.” <span class="verse-ref">Luke 18:22 (ESV)</span></blockquote>
+      <p>The man walks away very sorrowful, for he was very rich. Then Jesus says the line that has unsettled comfortable people ever since.</p>
+      <blockquote class="kjv">For it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God.” <span class="verse-ref">Luke 18:25 (ESV)</span></blockquote>
+      <p>The disciples are stunned and ask who then can be saved. His answer is the whole gospel in a sentence.</p>
+      <blockquote class="kjv">But he said, “What is impossible with man is possible with God.” <span class="verse-ref">Luke 18:27 (ESV)</span></blockquote>
+      <p>The point was never to squeeze the camel through. We can't get through on our money, our comfort, or our effort. Only God brings a sinner through, by grace. The needle's eye is the picture of that, and it is why this company exists.</p>
+    </div>
+    <div class="stack measure">
+      <p class="eyebrow">Why comfort?</p>
+      <h2>Our kind of riches</h2>
+      <p>Most of us will never be tempted to trust in gold. We are tempted to trust in comfort: a full refrigerator, a steady paycheck, a calendar with no room for God to interrupt. The rich fool in Luke 12 said it out loud.</p>
+      <blockquote class="kjv">And I will say to my soul, “Soul, you have ample goods laid up for many years; relax, eat, drink, be merry.”’ <span class="verse-ref">Luke 12:19 (ESV)</span></blockquote>
+      <p>Comfort is a good gift and a terrible master. It persuades us we don't need daily bread from anyone.</p>
+      <p><strong>Good gifts make terrible masters.</strong> We leave comfort to follow Jesus, not because comfort is a sin. Paul didn't tell the rich to stop being rich; he told them not to set their hope on riches, and to be generous and ready to share (1 Timothy 6:17-19).</p>
+      <p>So we take it on, but never to earn our way to God, which is impossible. Instead we train the way Paul told Timothy to, putting ourselves where the Lord has promised to meet His people: in His Word, in prayer, in fasting, in giving, and in the fellowship of the local church.</p>
+      <blockquote class="kjv">And he said to all, “If anyone would come after me, let him deny himself and take up his cross daily and follow me. <span class="verse-ref">Luke 9:23 (ESV)</span></blockquote>
+    </div>
+  </div></section>
+
+  <section class="band on-panel">
     <div class="wrap stack-lg">
       <div class="stack"><p class="eyebrow">Matthew 7:13-14 &middot; Two roads</p><h2>Consumer or covenant?</h2>
-      <p class="lede">Comfort isn't a sin, but left unchecked, it's the first step down a wide road. The way back up starts with Christ connecting us to Himself and to each other.</p></div>
+      <p class="lede">Comfort isn't a sin, but left unchecked, it can become the first step down a wide road. The good news is that the way back up is always open, and it starts with Christ connecting us to Himself and to each other.</p></div>
       <div class="grid-2">
         <div class="card">
           <p class="eyebrow">The wide road &middot; Consumerism</p>
@@ -374,113 +555,6 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
     </div>
   </section>
 
-  <section class="band on-panel">
-    <div class="wrap stack-lg">
-      <div class="stack"><p class="eyebrow">From thread to cord</p><h2>Three steps, each built on the last</h2><p class="lede">Every step is open to you, your group, or your whole church.</p></div>
-      <div class="grid-3">
-        <div class="card">
-          <svg class="ico"><use href="#i-bowl"/></svg>
-          <p class="eyebrow">Step 1 &middot; The thread &middot; Days to a weekend</p>
-          <h3>Hard Things</h3>
-          <p>Do one or all: the 14-Day Fast, the New Year Plunge in early January and an outdoor retreat weekend. On your own, with a group, or as a whole church.</p>
-          <a class="more" href="#hard-things">See Hard Things <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
-        </div>
-        <div class="card">
-          <svg class="ico"><use href="#i-road"/></svg>
-          <p class="eyebrow">Step 2 &middot; The strand &middot; 6 weeks</p>
-          <h3>The Narrow Road</h3>
-          <p>Six-week Bible studies for men, couples, teens, and families, with a video for every session and a capstone hard thing to finish.</p>
-          <a class="more" href="#narrow-road">See the study <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
-        </div>
-        <div class="card">
-          <svg class="ico"><use href="#i-cord"/></svg>
-          <p class="eyebrow">Step 3 &middot; The cord &middot; All year</p>
-          <h3>Cord</h3>
-          <p>Groups that keep going, all year. Church leaders get strategic and tactical resources: the Cord Field Guide, Hard Day event plans, and leader training.</p>
-          <a class="more" href="#churches">See Cord <svg class="ico ico-sm"><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap stack-lg">
-      <div class="stack"><p class="eyebrow">Next fast: January 2027</p><h2>14 days. One table at the finish.</h2>
-      <p class="lede">Three days to lay it down. Seven in the wilderness. Four on the road home. Everyone reads the same page each day, whatever level they fast at.</p></div>
-      <div class="stack">
-        <div class="days" id="days-strip" aria-hidden="true"></div>
-        <div class="phase-key">
-          <div><span>Days 1 to 3</span>Leave it at the gate</div>
-          <div><span>Days 4 to 10</span>Comfort is the enemy</div>
-          <div><span>Days 11 to 14</span>Possible with God</div>
-        </div>
-      </div>
-      <div class="btn-row"><a class="btn" href="#the-fast">How the fast works</a><a class="btn ghost" href="#the-fast" data-jump="signup">Reserve a spot</a></div>
-    </div>
-  </section>
-
-  <section class="band on-dark">
-    <div class="wrap grid-2">
-      <div class="stack">
-        <svg class="ico" style="width:44px;height:44px;color:var(--brass-lt)"><use href="#i-church"/></svg>
-        <p class="eyebrow">Cord, from War on Comfort</p>
-        <h2>A church that does hard things together</h2>
-        <p class="lede">Travel sports, the gym, the lake, and the extra shift all want the same hours your church does. Cord gives your people a team, a season, and a reason to show up, with eternal stakes.</p>
-        <div class="btn-row"><a class="btn" href="#churches">Cord for churches</a></div>
-      </div>
-      <div class="stack" style="justify-content:center">
-        <p class="verse">And though a man might prevail against one who is alone, two will withstand him—a threefold cord is not quickly broken.<span class="verse-ref">Ecclesiastes 4:12 (ESV)</span></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band tight">
-    <div class="wrap grid-2" style="align-items:center">
-      <div class="stack"><h2>Get the dispatch</h2><p class="muted">Fast dates, new gear, and one short Scripture meditation a month. No noise.</p></div>
-      <div class="form-card">
-        <form class="inline-form" data-form="Newsletter signup" novalidate>
-          <label for="nl-email" style="flex-basis:100%">Email address</label>
-          <input id="nl-email" name="Email" type="email" autocomplete="email" required placeholder="you@example.com">
-          <button class="btn" type="submit">Subscribe</button>
-          <div class="form-msg" role="status" style="flex-basis:100%"></div>
-        </form>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- ================= ABOUT ================= -->
-<div class="page" data-page="about">
-  <section class="page-head"><div class="wrap stack">
-    <p class="eyebrow">About us</p>
-    <h1 tabindex="-1">Why we fight comfort</h1>
-    <p class="lede">War on Comfort equips Christians and their churches to leave comfort for covenant, doing hard things together until we depend on Jesus for everything. Comfort is the enemy. Covenant is the way home.</p>
-  </div></section>
-
-  <section class="band"><div class="wrap grid-2">
-    <div class="stack measure">
-      <p class="eyebrow">The story behind the name</p>
-      <h2>The eye of the needle</h2>
-      <p>In Luke 18 a rich young ruler asks Jesus what he must do to inherit eternal life. He has kept the commandments from his youth. Jesus answers him plainly.</p>
-      <blockquote class="kjv">When Jesus heard this, he said to him, “One thing you still lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come, follow me.” <span class="verse-ref">Luke 18:22 (ESV)</span></blockquote>
-      <p>The man walks away very sorrowful, for he was very rich. Then Jesus says the line that has unsettled comfortable people ever since.</p>
-      <blockquote class="kjv">For it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God.” <span class="verse-ref">Luke 18:25 (ESV)</span></blockquote>
-      <p>The disciples are stunned and ask who then can be saved. His answer is the whole gospel in a sentence.</p>
-      <blockquote class="kjv">But he said, “What is impossible with man is possible with God.” <span class="verse-ref">Luke 18:27 (ESV)</span></blockquote>
-      <p>The point was never to squeeze the camel through. We can't get through on our money, our comfort, or our effort. Only God brings a sinner through, by grace. The needle's eye is the picture of that, and it is why this company exists.</p>
-    </div>
-    <div class="stack measure">
-      <p class="eyebrow">Why comfort?</p>
-      <h2>Our kind of riches</h2>
-      <p>Most of us will never be tempted to trust in gold. We are tempted to trust in comfort: a full refrigerator, a steady paycheck, a calendar with no room for God to interrupt. The rich fool in Luke 12 said it out loud.</p>
-      <blockquote class="kjv">And I will say to my soul, “Soul, you have ample goods laid up for many years; relax, eat, drink, be merry.”’ <span class="verse-ref">Luke 12:19 (ESV)</span></blockquote>
-      <p>Comfort is a good gift and a terrible master. It persuades us we don't need daily bread from anyone.</p>
-      <p><strong>Good gifts make terrible masters.</strong> We leave comfort to follow Jesus, not because comfort is a sin. Paul didn't tell the rich to stop being rich; he told them not to set their hope on riches, and to be generous and ready to share (1 Timothy 6:17-19).</p>
-      <p>So we fight it. We don't fight to earn our way to God, which is impossible. We fight the way Paul told Timothy to, training ourselves for godliness, putting ourselves where the Lord has promised to meet His people: in His Word, in prayer, in fasting, in giving, and in the fellowship of the local church.</p>
-      <blockquote class="kjv">And he said to all, “If anyone would come after me, let him deny himself and take up his cross daily and follow me. <span class="verse-ref">Luke 9:23 (ESV)</span></blockquote>
-    </div>
-  </div></section>
-
   <section class="band on-dark"><div class="wrap stack-lg">
     <div class="stack"><p class="eyebrow">What we believe</p><h2>Followers of Jesus</h2>
     <p class="lede">We are followers of Jesus Christ, and we gladly serve any church that preaches the gospel. These convictions shape everything we write.</p></div>
@@ -503,7 +577,7 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       <p class="eyebrow">Who we are</p>
       <h2>It started in a pew</h2>
       <p>War on Comfort began on a Sunday morning in Coweta County, Georgia, with a Bible sliding off one knee and a notebook off the other. The first idea was simple: a better way to hold the Word and take notes at the same time.</p>
-      <p>The harder question came next. Why make Bible study easier if we aren't going to let the Bible make us uncomfortable? That question turned a product into a mission, and a season of studying biblical fasting turned the mission into the 14-Day Fast.</p>
+      <p>The harder question came next, for myself and my life group: why make Bible study easier if we aren't going to let the Bible make us uncomfortable? That question turned a product into a mission, and a season of studying biblical fasting turned the mission into the 14-Day Fast.</p>
       <p>We are a small, family-run company. We answer our own email.</p>
       <p><strong>Jeremiah</strong><br><span class="muted">Founder, War on Comfort</span></p>
     </div>
@@ -511,13 +585,16 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       <p class="eyebrow">How we check our work</p>
       <h2>Reviewed before it ships</h2>
       <ul class="tick-list">
-        <li><svg class="ico"><use href="#i-shield"/></svg><div><strong>Medical review.</strong> Our fasting levels, safety guidance, and return-to-food plans are reviewed by a licensed physician before publication.</div></li>
-        <li><svg class="ico"><use href="#i-book"/></svg><div><strong>Pastoral review.</strong> Every devotional page is reviewed by a pastor for faithfulness to Scripture.</div></li>
-        <li><svg class="ico"><use href="#i-gift"/></svg><div><strong>Open books on giving.</strong> Our giving is tracked by an independent accountant and reported on the <a href="#giving">Giving page</a>.</div></li>
+        <li><svg class="ico"><use href="#i-shield"/></svg><div><strong>Medical review.</strong> Our fasting levels, safety guidance, and return-to-food plans are reviewed by [PHYSICIAN REVIEWER NAME, MD] before publication.</div></li>
+        <li><svg class="ico"><use href="#i-book"/></svg><div><strong>Pastoral review.</strong> Every devotional page is reviewed by [PASTOR REVIEWER NAME, CHURCH] for faithfulness to Scripture.</div></li>
+        <li><svg class="ico"><use href="#i-gift"/></svg><div><strong>Open books on giving.</strong> Our giving is tracked by [ACCOUNTANT NAME OR FIRM] and reported on the <a href="#giving">Giving page</a>.</div></li>
       </ul>
       <div class="btn-row"><a class="btn" href="#the-fast">Join the 14-Day Fast</a><a class="btn ghost" href="#contact" data-jump="contact-form">Write to us</a></div>
     </div>
   </div></section>
+  <section class="band tight"><div class="wrap"><div class="card next-road" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <div class="stack" style="max-width:62ch"><p class="eyebrow">Next on the road</p><h3>Take the first step</h3><p>You don&rsquo;t have to have it all figured out to start, and you won&rsquo;t walk alone. Fourteen days of the fast is a good place to begin.</p></div>
+    <a class="btn red" href="#the-fast">Start with the 14-Day Fast</a></div></div></section>
 </div>
 
 <!-- ================= THE FAST ================= -->
@@ -525,7 +602,9 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
   <section class="page-head"><div class="wrap stack">
     <p class="eyebrow">Step 1 &middot; The thread &middot; Luke 9:23</p>
     <h1 tabindex="-1">Hard Things</h1>
-    <p class="lede">The hard thing isn&rsquo;t holy. It&rsquo;s practice at being uncomfortable and finding that Christ is enough. Do one or all, on your own, with a group, or as a whole church.</p>
+    <p class="lede">A hard thing isn&rsquo;t holy on its own, but it&rsquo;s a wonderful teacher. For a few days or a weekend, you set down a comfort you lean on, and with other people beside you, you find out that Christ is enough. Do one or all, on your own, with a group, or as a whole church.</p>
+  
+    <nav class="you-are-here" aria-label="Where this fits on the road"><span class="trail-here">You are here</span><ol><li class="on"><a href="#hard-things"><b>1</b>Hard Things</a></li><li><a href="#narrow-road"><b>2</b>The Narrow Road</a></li><li><a href="#churches"><b>3</b>Cord</a></li></ol></nav>
   </div></section>
 
   <section class="band"><div class="wrap stack-lg">
@@ -571,14 +650,19 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       </ol>
     </div>
   </div></section>
+  <section class="band tight"><div class="wrap"><div class="card next-road" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <div class="stack" style="max-width:62ch"><p class="eyebrow">Next on the road</p><h3>The Narrow Road</h3><p>A hard thing shows you where you&rsquo;ve been leaning, but one season is only the start. The Narrow Road turns that lesson into a weekly habit of leaning on Jesus, walked with a group.</p></div>
+    <a class="btn red" href="#narrow-road">See the study</a></div></div></section>
 </div>
 
 <div class="page" data-page="the-fast">
   <section class="page-head"><div class="wrap stack">
     <p class="eyebrow">The 14-Day Fast &middot; January 2027</p>
     <h1 tabindex="-1">14 days. One table at the finish.</h1>
-    <p class="lede">A guided fast built on Scripture and walked together. Choose the level that fits you, read the same page as everyone else, and break bread together on day 14.</p>
+    <p class="lede">Hunger has a way of showing us what we lean on, but it can also teach us to lean on Jesus. This is a guided fast built on Scripture and walked together: choose the level that fits you, read the same page as everyone else, and break bread together on day 14.</p>
     <div class="btn-row"><a class="btn red" href="#the-fast" data-jump="signup">Reserve my spot</a><a class="btn ghost" href="#churches">Bring it to your church</a></div>
+  
+    <nav class="you-are-here" aria-label="Where this fits on the road"><span class="trail-here">You are here</span><ol><li class="on"><a href="#hard-things"><b>1</b>Hard Things</a></li><li><a href="#narrow-road"><b>2</b>The Narrow Road</a></li><li><a href="#churches"><b>3</b>Cord</a></li></ol></nav>
   </div></section>
 
   <section class="band"><div class="wrap grid-2">
@@ -604,7 +688,7 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       </div>
       <div class="card">
         <span class="pill">Days 4 to 10</span>
-        <h3>Comfort is the enemy</h3>
+        <h3>Through the wilderness</h3>
         <p>The wilderness. We feel our weakness and learn that hunger is a call to prayer.</p>
         <p class="small muted"><strong>Readings:</strong> Deuteronomy 8 &middot; 1 Kings 19 &middot; Psalm 63 &middot; Daniel 1 and 10 &middot; Joel 2 &middot; 2 Corinthians 12:1-10 &middot; Philippians 3 &middot; Hebrews 12</p>
       </div>
@@ -728,14 +812,19 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       </div>
     </div>
   </div></section>
+  <section class="band tight"><div class="wrap"><div class="card next-road" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <div class="stack" style="max-width:62ch"><p class="eyebrow">Next on the road</p><h3>The Narrow Road</h3><p>A hard thing shows you where you&rsquo;ve been leaning, but one season is only the start. The Narrow Road turns that lesson into a weekly habit of leaning on Jesus, walked with a group.</p></div>
+    <a class="btn red" href="#narrow-road">See the study</a></div></div></section>
 </div>
 
 <div class="page" data-page="narrow-road">
   <section class="page-head"><div class="wrap stack">
     <p class="eyebrow">A War on Comfort Bible study &middot; Matthew 7:14</p>
     <h1 tabindex="-1">The Narrow Road</h1>
-    <p class="lede">Six weeks. Six hard things. One point: the hard thing isn&rsquo;t holy. It trains us to be all right when we&rsquo;re uncomfortable, so we can hand everything over to Jesus.</p>
+    <p class="lede">Six weeks, six hard things, and one point. The hard thing isn&rsquo;t holy, but it trains you to be all right when you&rsquo;re uncomfortable, so you can hand everything over to Jesus. It&rsquo;s the next step after a hard thing, and you walk it with a group.</p>
     <div class="btn-row"><a class="btn red" href="#churches" data-jump="church-form">Bring it to your group</a><a class="btn ghost" href="#narrow-road" data-jump="nr-editions">See the editions</a></div>
+  
+    <nav class="you-are-here" aria-label="Where this fits on the road"><span class="trail-here">You are here</span><ol><li><a href="#hard-things"><b>1</b>Hard Things</a></li><li class="on"><a href="#narrow-road"><b>2</b>The Narrow Road</a></li><li><a href="#churches"><b>3</b>Cord</a></li></ol></nav>
   </div></section>
 
   <section class="band"><div class="wrap grid-2">
@@ -777,7 +866,7 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
         <li><svg class="ico"><use href="#i-check"/></svg><span>A full-color workbook with real lines to write on and a prayer for every day</span></li>
         <li><svg class="ico"><use href="#i-check"/></svg><span>A session video for each week, unlocked with the access code printed in your workbook</span></li>
         <li><svg class="ico"><use href="#i-check"/></svg><span>Leader notes, discussion questions, and a capstone planner</span></li>
-        <li><svg class="ico"><use href="#i-check"/></svg><span>Safety guidance written for each edition, reviewed by a pastor</span></li>
+        <li><svg class="ico"><use href="#i-check"/></svg><span>Safety guidance written for each edition, reviewed by [PASTOR REVIEWER NAME, CHURCH]</span></li>
       </ul>
       <p class="price">[PRICE] <span class="small muted" style="font-family:var(--body);font-weight:400">per workbook. Group pricing for churches.</span></p>
     </div>
@@ -788,14 +877,19 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       <div class="btn-row"><a class="btn" href="#churches">See Cord for churches</a></div>
     </div>
   </div></section>
+  <section class="band tight"><div class="wrap"><div class="card next-road" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <div class="stack" style="max-width:62ch"><p class="eyebrow">Next on the road</p><h3>Cord</h3><p>Six weeks can change a lot, but habits fade when we walk alone. A Cord keeps the same people together all year, so you keep leaning on Jesus long after the study ends.</p></div>
+    <a class="btn red" href="#churches">See Cord</a></div></div></section>
 </div>
 
 <div class="page" data-page="new-year-plunge">
   <section class="page-head"><div class="wrap stack">
     <p class="eyebrow">Hard Things &middot; Early January</p>
     <h1 tabindex="-1">The New Year Plunge</h1>
-    <p class="lede">In a few minutes, every nerve in your body will tell you to get out. You&rsquo;ll stay anyway, for one minute, because you chose to. Comfort talks to us like that every day, and most days we listen.</p>
+    <p class="lede">In a few minutes, every nerve in your body will tell you to get out. You&rsquo;ll stay anyway, for one minute, because you chose to. Comfort talks to us like that every day, and most days we listen, but one cold minute offered to God can teach you to listen to Him instead.</p>
     <div class="btn-row"><a class="btn red" href="#new-year-plunge" data-jump="plunge-form">Host one at your church</a><a class="btn ghost" href="#new-year-plunge" data-jump="plunge-night">See the night</a></div>
+  
+    <nav class="you-are-here" aria-label="Where this fits on the road"><span class="trail-here">You are here</span><ol><li class="on"><a href="#hard-things"><b>1</b>Hard Things</a></li><li><a href="#narrow-road"><b>2</b>The Narrow Road</a></li><li><a href="#churches"><b>3</b>Cord</a></li></ol></nav>
   </div></section>
 
   <section class="band"><div class="wrap grid-2">
@@ -864,6 +958,9 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       </form>
     </div>
   </div></section>
+  <section class="band tight"><div class="wrap"><div class="card next-road" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <div class="stack" style="max-width:62ch"><p class="eyebrow">Next on the road</p><h3>The Narrow Road</h3><p>A hard thing shows you where you&rsquo;ve been leaning, but one season is only the start. The Narrow Road turns that lesson into a weekly habit of leaning on Jesus, walked with a group.</p></div>
+    <a class="btn red" href="#narrow-road">See the study</a></div></div></section>
 </div>
 
 <div class="page" data-page="retreat">
@@ -872,6 +969,8 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
     <h1 tabindex="-1">The Outdoor Retreat</h1>
     <p class="lede">Friday night to Sunday noon, outside, with the phones left at the gate. A dawn climb, an hour alone with God, shared work, and a fire. You come home tired, quieter, and closer to the people you went with.</p>
     <div class="btn-row"><a class="btn red" href="#retreat" data-jump="retreat-form">Get the dates</a><a class="btn ghost" href="#retreat" data-jump="retreat-weekend">See the weekend</a></div>
+  
+    <nav class="you-are-here" aria-label="Where this fits on the road"><span class="trail-here">You are here</span><ol><li class="on"><a href="#hard-things"><b>1</b>Hard Things</a></li><li><a href="#narrow-road"><b>2</b>The Narrow Road</a></li><li><a href="#churches"><b>3</b>Cord</a></li></ol></nav>
   </div></section>
 
   <section class="band"><div class="wrap grid-2">
@@ -945,9 +1044,9 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       <p class="eyebrow">Spring 2027</p>
       <h2>Be the first to hear</h2>
       <table>
-        <tr><th>When</th><td>[DATE], Friday 6:00 p.m. to Sunday noon</td></tr>
-        <tr><th>Where</th><td>[LOCATION], a group campsite within about an hour of Coweta County, Georgia</td></tr>
-        <tr><th>Cost</th><td>[PRICE] per person, including meals and the campsite</td></tr>
+        <tr><th>When</th><td>Date coming soon, Friday 6:00 p.m. to Sunday noon</td></tr>
+        <tr><th>Where</th><td>A group campsite within about an hour of Coweta County, Georgia. We&rsquo;ll name the site soon.</td></tr>
+        <tr><th>Cost</th><td>One price per person, covering meals and the campsite. Sign up to hear it first.</td></tr>
         <tr><th>Churches</th><td>Want to run one for your own people? We&rsquo;ll send the retreat plan.</td></tr>
       </table>
     </div>
@@ -965,6 +1064,9 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       </form>
     </div>
   </div></section>
+  <section class="band tight"><div class="wrap"><div class="card next-road" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <div class="stack" style="max-width:62ch"><p class="eyebrow">Next on the road</p><h3>The Narrow Road</h3><p>A hard thing shows you where you&rsquo;ve been leaning, but one season is only the start. The Narrow Road turns that lesson into a weekly habit of leaning on Jesus, walked with a group.</p></div>
+    <a class="btn red" href="#narrow-road">See the study</a></div></div></section>
 </div>
 
 <!-- ================= SHOP ================= -->
@@ -1042,7 +1144,7 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
     <div class="stack measure">
       <p class="eyebrow">The ledger</p>
       <h2>Check our math</h2>
-      <p>A promise like this should be checkable. After every quarter and every fast we publish what came in, what went out, and who received it. An independent accountant keeps the records.</p>
+      <p>A promise like this should be checkable. After every quarter and every fast we publish what came in, what went out, and who received it. [ACCOUNTANT NAME OR FIRM] keeps the records.</p>
       <div class="tbl"><table>
         <tr><th>Report</th><th>Covers</th><th>Status</th></tr>
         <tr><td>First fast report</td><td>January 2027 fast</td><td>Publishes February 2027</td></tr>
@@ -1065,8 +1167,10 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
   <section class="page-head"><div class="wrap stack">
     <p class="eyebrow">Cord, from War on Comfort</p>
     <h1 tabindex="-1">A church that does hard things together</h1>
-    <p class="lede">War on Comfort equips Christians and their churches to leave comfort for covenant, doing hard things together until we depend on Jesus for everything. Cord is how a church does that all year. Your pastor leads. We supply the framework and the materials.</p>
+    <p class="lede">Travel sports, work, and a full calendar all compete for your people&rsquo;s time, but a church that does hard things together gives them a team, a season, and a reason to show up. Cord is how a church walks the whole road all year. Your pastor leads, and we supply the framework and the materials.</p>
     <div class="btn-row"><a class="btn red" href="#churches" data-jump="church-form">Talk to us</a><a class="btn ghost" href="#churches" data-jump="cord-path">How Cord works</a></div>
+  
+    <nav class="you-are-here" aria-label="Where this fits on the road"><span class="trail-here">You are here</span><ol><li><a href="#hard-things"><b>1</b>Hard Things</a></li><li><a href="#narrow-road"><b>2</b>The Narrow Road</a></li><li class="on"><a href="#churches"><b>3</b>Cord</a></li></ol></nav>
   </div></section>
 
   <section class="band"><div class="wrap grid-2">
@@ -1193,6 +1297,9 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       </form>
     </div>
   </div></section>
+  <section class="band tight"><div class="wrap"><div class="card next-road" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <div class="stack" style="max-width:62ch"><p class="eyebrow">Next on the road</p><h3>Back to the first step</h3><p>Every Cord season starts the way the road did, with one hard thing taken together. Pick the next one, and watch your people grow a little more dependent on Jesus each time.</p></div>
+    <a class="btn red" href="#hard-things">See Hard Things</a></div></div></section>
 </div>
 
 <!-- ================= STORIES ================= -->
@@ -1277,7 +1384,7 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
       </div>
       <ul class="tick-list">
         <li><svg class="ico"><use href="#i-mail"/></svg><div><strong>Email</strong><br><a href="mailto:hello@waroncomfort.org">hello@waroncomfort.org</a></div></li>
-        <li><svg class="ico"><use href="#i-pin"/></svg><div><strong>Mail</strong><br>War on Comfort LLC<br>123 Main Street<br>Anytown, GA 30000</div></li>
+        <li><svg class="ico"><use href="#i-pin"/></svg><div><strong>Mail</strong><br>War on Comfort LLC<br>[MAILING ADDRESS]</div></li>
       </ul>
     </div>
   </div></section>
@@ -1327,7 +1434,7 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
         <li><a href="#about">About us</a></li><li><a href="#giving">Giving</a></li><li><a href="#contact">Contact and FAQ</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#terms">Terms</a></li></ul></div>
       <div><h4>Reach us</h4><ul>
         <li><a href="mailto:hello@waroncomfort.org">hello@waroncomfort.org</a></li>
-        <li>War on Comfort LLC<br>123 Main Street<br>Anytown, GA 30000</li></ul></div>
+        <li>War on Comfort LLC<br>[MAILING ADDRESS]</li></ul></div>
     </div>
     <div class="foot-base">
       <span>&copy; 2027 War on Comfort LLC.</span>
@@ -1510,7 +1617,7 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
     var v = $("#plan-start").value, tb = $("#plan-table"), note = $("#plan-note");
     tb.innerHTML = "";
     if(!/^\d{4}-\d{2}-\d{2}$/.test(v)){ note.textContent = "Pick a start date to see your calendar."; return; }
-    var rows = [["Order your kit by", -28],["Open sign-ups", -14],["Day 1: Leave it at the gate", 0],["Day 4: Comfort is the enemy", 3],["Day 11: Possible with God", 10],["Day 14: The table", 13]];
+    var rows = [["Order your kit by", -28],["Open sign-ups", -14],["Day 1: Leave it at the gate", 0],["Day 4: Through the wilderness", 3],["Day 11: Possible with God", 10],["Day 14: The table", 13]];
     rows.forEach(function(r){ var tr = el("tr"); tr.appendChild(el("th",null,r[0])); tr.appendChild(el("td",null,fmt(addDays(v,r[1])))); tb.appendChild(tr); });
     var last = addDays(v,13).getUTCDay();
     note.textContent = last === 0 ? "Day 14 lands on a Sunday. Plan the fellowship meal after morning worship." : "Day 14 lands on a " + DOW[last] + ". Start on a Monday if you want to finish on a Sunday.";
@@ -1559,7 +1666,6 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
   route();
 })();
 </script>
-
 <style>
 #pv-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#A8291C;color:#F6F3E9;font:600 14px/1.4 "Public Sans",sans-serif;text-align:center;padding:10px 16px;letter-spacing:.02em}
 #pv-toast{position:fixed;left:50%;bottom:56px;transform:translateX(-50%);z-index:10000;background:#1A1D15;color:#F6F3E9;font:500 15px/1.4 "Public Sans",sans-serif;padding:12px 18px;border-radius:4px;opacity:0;transition:opacity .2s;pointer-events:none}
@@ -1580,5 +1686,8 @@ body{padding-bottom:44px}
   },true);
 })();
 </script>
+
+
+
 </body>
 </html>
